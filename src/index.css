@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100 min-h-screen;
+  }
+}
+
+@layer components {
+  .matrix-cell {
+    @apply w-16 h-16 flex items-center justify-center text-xl font-bold rounded border-2;
+  }
+  .panel {
+    @apply bg-gray-900 rounded-2xl border border-gray-700 p-5 shadow-xl;
+  }
+  .btn-primary {
+    @apply px-4 py-2 rounded-lg font-semibold transition-all duration-150
+           bg-amber-500 hover:bg-amber-400 text-gray-950 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply px-4 py-2 rounded-lg font-semibold transition-all duration-150
+           bg-gray-700 hover:bg-gray-600 text-gray-100 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-danger {
+    @apply px-4 py-2 rounded-lg font-semibold transition-all duration-150
+           bg-red-700 hover:bg-red-600 text-white disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+}
